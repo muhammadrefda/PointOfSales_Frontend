@@ -87,3 +87,143 @@ h1 {
 .delete-button:hover {
     background-color: #c82333;
 }
+
+/* Tombol Update */
+.update-button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-left: auto;
+}   
+
+.update-button:hover {
+    background-color: #218838;
+}
+
+/* =========================== */
+/* === CSS MODAL (BARU)    === */
+/* =========================== */
+
+.modal-overlay {
+    position: fixed; /* Tetap di layar */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* Latar belakang gelap transparan */
+    
+    /* Sembunyikan secara default */
+    display: none; 
+    
+    /* Tengahkan konten */
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* Kelas "show" ini akan kita tambahkan/hapus via JavaScript */
+.modal-overlay.show {
+    display: flex;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 24px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 400px; /* Lebar maksimum modal */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.modal-content h2 {
+    margin-top: 0;
+}
+
+.modal-content input[type="text"] {
+    width: calc(100% - 20px); /* Sesuaikan padding */
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end; /* Tombol di kanan */
+    gap: 10px; /* Jarak antar tombol */
+}
+
+.modal-actions button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.modal-actions .btn-primary {
+    background-color: #007bff; /* Biru */
+    color: white;
+}
+
+.modal-actions .btn-secondary {
+    background-color: #f1f1f1; /* Abu-abu muda */
+    color: #333;
+}
+
+
+
+
+/* Style untuk Form Grup */
+.form-group {
+    margin-bottom: 15px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box; /* Penting agar padding tidak merusak layout */
+    /* Sedikit lebih besar agar mudah disentuh */   
+     box-sizing: border-box; /* Penting agar padding tidak merusak layout */
+     border: 1px solid #ccc;
+     border-radius: 4px;
+     font-size: 1rem;
+}
+
+/* Style untuk Tabel Produk */
+#product-list-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#product-list-table th,
+#product-list-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+#product-list-table th {
+    background-color: #f2f2f2;
+}
+
+#product-list-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+#product-list-table td button {
+    margin-right: 5px;
+}
